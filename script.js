@@ -1,3 +1,3 @@
 function sayHello() {
-    alert("Hello Stephen! Welcome to my website.");
+    alert("Hello! Welcome to my website. Thanks for visiting!");
 }
